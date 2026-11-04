@@ -6,7 +6,7 @@ Write any challenges faced while implementing the first sprint features.
 
 ## **Use Case Diagram**
 
-Include diagram from very first deliverable.
+<img width="328" height="185" alt="Screenshot 2026-11-04 at 3 15 54 PM" src="https://github.com/user-attachments/assets/54301f2b-865f-4e41-84f6-35a04b86dac8" />
 
 ## **Revised Use Case Diagram Sprint 1**
 
