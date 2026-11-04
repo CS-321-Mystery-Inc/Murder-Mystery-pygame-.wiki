@@ -14,6 +14,8 @@ This section is "to present and explain the use case diagram changes, and
 refer to their related features or functionalities 
 (with a link to the issue containing the feature)."
 
+- include changes related to professor feedback and talk about how the features we worked on for this sprint (game exploration/navigation and two player co-op play) impact user stories and ultimately our use case diagram
+
 ## **Implementation Summary**
 
 This section is "where you explain the source code files 
