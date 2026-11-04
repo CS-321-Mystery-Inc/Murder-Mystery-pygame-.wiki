@@ -9,7 +9,7 @@ Write any challenges faced while implementing the first sprint features.
 <img width="328" height="185" alt="Screenshot 2026-11-04 at 3 15 54 PM" src="https://github.com/user-attachments/assets/54301f2b-865f-4e41-84f6-35a04b86dac8" />
 
 ## **Revised Use Case Diagram Sprint 1**
-<img width="937" height="1341" alt="IMG_2423" src="https://github.com/user-attachments/assets/751923fb-3e49-48b7-bd29-e7a903733cc6" />
+<img width="328" height="185" alt="IMG_2423" src="https://github.com/user-attachments/assets/751923fb-3e49-48b7-bd29-e7a903733cc6" />
 
 
 This section is "to present and explain the use case diagram changes, and
