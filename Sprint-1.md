@@ -4,6 +4,10 @@
 
 Write any challenges faced while implementing the first sprint features.
 
+## **Use Case Diagram**
+
+Include diagram from very first deliverable.
+
 ## **Revised Use Case Diagram Sprint 1**
 
 This section is "to present and explain the use case diagram changes, and
