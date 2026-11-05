@@ -19,14 +19,5 @@ Links: https://github.com/CS-321-Mystery-Inc/Murder-Mystery-pygame-/issues/30, h
 
 ## **Implementation Summary**
 
-This section is "where you explain the source code files 
-you are using in your MVP implementation. A sentence will suffice, 
-and you may ignore any configuration or framework-generated code."
-
-Gameplay Exploration:
-
-Navigation: Implemented menu functionalities (main menu/title screen, pause/options menu).
-
-Two Player Cooperative Gameplay:
-
+The "data" folder contains the game loop, as well as the necessary assets required for the demo to run.
 
