@@ -5,6 +5,7 @@ Document the changes if any to your requirements, architecture, and/or design. B
 
 # Technology Used
 Briefly discuss the technologies that you have used (language, platform, patterns, etc.).
+
 We are using Python and the Pygame library to create our game.
 
 # Contributions and Design Decisions
