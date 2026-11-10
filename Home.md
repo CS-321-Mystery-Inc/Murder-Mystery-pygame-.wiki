@@ -5,10 +5,16 @@ Document the changes if any to your requirements, architecture, and/or design. B
 
 # Technology Used
 Briefly discuss the technologies that you have used (language, platform, patterns, etc.).
+We are using Python and the Pygame library to create our game.
 
 # Contributions and Design Decisions
 
 Describe how the work was distributed for development purposes and mention who implemented each piece and based on which design documents and their source code. If multiple people have worked on one piece, document the % of contribution of each member with respect to that piece.
 
+Arooj contributed to creating the title screen, main menu, and pause menu of the game. Arooj also drew and interpreted the diagrams in Sprint 1. Xuno and Arooj also created storyboards for user stories.
+
 # Software Reuse
 If you have reused code (methods, classes, components, etc.), provide details of the elements that have been reused and include attributions to the original author(s) [if you followed tutorials, stack overflow posts, etc., include links to those as well]. Also discuss if reuse was beneficial (why/why not).
+
+For the main menu, I looked up tutorials on how to implement main and pause menus using the Pygame framework, they had also linked a GitHub repository that contained source code for the tutorials. Reusing this was beneficial because it captured all the base components necessary for navigating a main menu and a pause menu within our game. However, I did have to create my own text assets and modify most of the code to make sure that it aligns with the functionality of our game.
+Link: https://github.com/russs123/pygame_tutorials/tree/main
