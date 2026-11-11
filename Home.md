@@ -3,7 +3,7 @@ Welcome to the Murder-Mystery-pygame- wiki!
 # Change Log
 Document the changes if any to your requirements, architecture, and/or design. Briefly discuss when those changes were identified and how your team accommodated those changes.
 
-Arooj: Originally, I had created a separate pause menu that followed the same format and design as the title screen. However, it was more efficient and less difficult to use the base pause menu that Sean had already coded in. I just added the "notebook" section, which would be serving as the inventory.
+Arooj: Originally, I had created a separate pause menu that followed the same format and design as the title screen. However, it was more efficient and straightforward to use the base pause menu that Sean had already coded in. I just added the "notebook" section, which would be serving as the inventory.
 
 # Technology Used
 Briefly discuss the technologies that you have used (language, platform, patterns, etc.).
