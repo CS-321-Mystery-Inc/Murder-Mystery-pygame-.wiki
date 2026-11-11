@@ -14,6 +14,8 @@ Describe how the work was distributed for development purposes and mention who i
 
 Arooj contributed to creating the title screen, main menu, and pause menu of the game. Arooj also drew and interpreted the diagrams in Sprint 1. Xuno and Arooj also created storyboards for user stories.
 
+Sarah created two branches to fix issues regarding the character sprites.
+
 # Software Reuse
 If you have reused code (methods, classes, components, etc.), provide details of the elements that have been reused and include attributions to the original author(s) [if you followed tutorials, stack overflow posts, etc., include links to those as well]. Also discuss if reuse was beneficial (why/why not).
 
