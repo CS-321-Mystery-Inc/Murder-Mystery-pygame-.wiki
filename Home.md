@@ -23,5 +23,3 @@ If you have reused code (methods, classes, components, etc.), provide details of
 
 For the main menu, I looked up tutorials on how to implement main and pause menus using the Pygame framework, they had also linked a GitHub repository that contained source code for the tutorials. Reusing this was beneficial because it captured all the base components necessary for navigating a main menu and a pause menu within our game. However, I did have to create my own text assets and modify most of the code to make sure that it aligns with the functionality of our game.
 Link: https://github.com/russs123/pygame_tutorials/tree/main
-
-# Diagrams
