@@ -5,6 +5,8 @@ Document the changes if any to your requirements, architecture, and/or design. B
 
 Arooj: Originally, I had created a separate pause menu that followed the same format and design as the title screen. However, it was more efficient and straightforward to use the base pause menu that Sean had already coded in. I just added the "notebook" section, which would be serving as the inventory.
 
+Jasmin: I added onto the menu screen, by adding a save + load button to allow for saving a game progress. Currently working with Xuno (who is handling UI) to integrate the evidence collection into the gameplay.
+
 # Technology Used
 Briefly discuss the technologies that you have used (language, platform, patterns, etc.).
 
