@@ -10,6 +10,8 @@ Jasmin: I added onto the menu screen, by adding a save and load button to allow 
 
 Xuno: After testing out the demo for our game, I made some changes to the main menu, allowing for easier navigation. As mentioned by Jasmin, my focus for the upcoming sprint will be the UI for features 3 and 5.
 
+Sarah: I fixed issues regarding character sprites not having transparent backgrounds as well as not facing the correct direction when moving.
+
 # Technology Used
 // Briefly discuss the technologies that you have used (language, platform, patterns, etc.).// 
 
