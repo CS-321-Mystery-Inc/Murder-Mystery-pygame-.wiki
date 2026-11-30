@@ -4,10 +4,12 @@
 
 [3] Clockwork Raven. 2026. Free - Raven Fantasy Icons. _itch.io_. https://clockworkraven.itch.io/raven-fantasy-icons
 
-[4] Russs123. n.d. Pygame Tutorials. _GitHub_. https://github.com/russs123/pygame_tutorials/tree/main
+[4] Free Game Assets. 2022. Free Townspeople Cyberpunk. _itch.io_. https://free-game-assets.itch.io/free-townspeople-cyberpunk-pixel-art
 
-[5] The Psychic Studio. n.d. The Emperor Tarot Card Meaning. _The Psychic Studio_. https://thepsychicstudio.com/tarot-card-meanings/the-emperor
+[5] Russs123. n.d. Pygame Tutorials. _GitHub_. https://github.com/russs123/pygame_tutorials/tree/main
 
-[6] The Psychic Studio. n.d. Justice Tarot Card Meaning. _The Psychic Studio_. https://thepsychicstudio.com/tarot-card-meanings/justice
+[6] The Psychic Studio. n.d. The Emperor Tarot Card Meaning. _The Psychic Studio_. https://thepsychicstudio.com/tarot-card-meanings/the-emperor
 
-[7] ToffeeCraft. 2025. Slime Cat Mega Pack. _itch.io_. https://toffeecraft.itch.io/slime-cat-mega-pack
+[7] The Psychic Studio. n.d. Justice Tarot Card Meaning. _The Psychic Studio_. https://thepsychicstudio.com/tarot-card-meanings/justice
+
+[8] ToffeeCraft. 2025. Slime Cat Mega Pack. _itch.io_. https://toffeecraft.itch.io/slime-cat-mega-pack
