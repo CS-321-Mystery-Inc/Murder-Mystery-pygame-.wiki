@@ -2,7 +2,7 @@
 Document the changes if any to your requirements, architecture, and/or design. Briefly discuss when those changes were identified and how your team accommodated those changes.
 
 # Technology used
-Briefly discuss the technologies that you have used (language, platform, patterns, etc.).
+We are using Pygame, a free open source Python library to create 2D video games.  
 
 # Contributions and Design Decisions
 Describe how the work was distributed for development purposes and mention who implemented each piece and based on which design documents and their source code. If multiple people have worked on one piece, document the % of contribution of each member with respect to that piece.
