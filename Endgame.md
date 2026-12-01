@@ -9,7 +9,7 @@ We are using Pygame, a free open source Python library to create 2D video games.
 # Contributions and Design Decisions
 Describe how the work was distributed for development purposes and mention who implemented each piece and based on which design documents and their source code. If multiple people have worked on one piece, document the % of contribution of each member with respect to that piece.
 
-Arooj: Worked on the base functionality of clues being collected. Worked on creating the backgrounds for level 1 and 2. Implemented door spawning when a key is collected. Created title screen.
+Arooj: Worked on the base functionality of clues being collected. Worked on creating the backgrounds for level 1 and 2. Implemented door spawning when a key is collected. Created title screen. Worked on Endgame wiki.
 
 # Software Reuse
 If you have reused code (methods, classes, components, etc.), provide details of the elements that have been reused and include attributions to the original author(s) [if you followed tutorials, stack overflow posts, etc., include links to those as well]. Also discuss if reuse was beneficial (why/why not).
