@@ -12,11 +12,16 @@ Arooj: Worked on the base functionality of clues being collected. Worked on crea
 # Software Reuse
 If you have reused code (methods, classes, components, etc.), provide details of the elements that have been reused and include attributions to the original author(s) [if you followed tutorials, stack overflow posts, etc., include links to those as well]. Also discuss if reuse was beneficial (why/why not).
 
-Followed YouTube tutorials to include a door: (link)
+To create and spawn a door, we loosely followed a Youtube tutorial. This was beneficial because we wanted to include a passage way to move to the next level. We thought spawning a door when a key is collected can indicate to players that you move on from the first level. The implementation differs a bit since the video shows the door already present in the level, but we made it so that the door is only visible when the key is collected.
 
-This was beneficial because we wanted to include a passage way to move to the next level. We thought spawning a door when a key is collected can indicate to players that you move on from the first level.
+Link to tutorial video: ()
 
 There were also a lot of methods that were defined in the main gameplay loop file that we reused, but all functions in this file were created by us. We wanted to organize all functionalities so that it'd be easier to call and reuse, like spawning NPCs and clues, collecting clues, and updating the database (notebook and saving/loading the game).
+
+For the title screen, we referenced a repository that showed how to implement both a title screen and a pause menu. We used a website to create the buttons for the title screen.
+
+Link to Github: ()
+Link to Website: ()
 
 # Agreement minutes with the GTA
 We agreed to implement the database portion of our game, the notebook of collected clues (Feature 5). We also needed to include clues on the map and NPCs (Feature 4), making sure that clues are also being collected by player 1. We also agreed to make another level of the game.
