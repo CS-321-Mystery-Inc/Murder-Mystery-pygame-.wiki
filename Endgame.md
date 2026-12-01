@@ -11,7 +11,6 @@ Describe how the work was distributed for development purposes and mention who i
 If you have reused code (methods, classes, components, etc.), provide details of the elements that have been reused and include attributions to the original author(s) [if you followed tutorials, stack overflow posts, etc., include links to those as well]. Also discuss if reuse was beneficial (why/why not).
 
 # Agreement minutes with the GTA
-Write down what you agreed with the GTA, including the feature (issue number) and changes needed to meet this sprint instructions.
 We agreed to implement the database portion of our game, the notebook of collected clues (Feature 5). We also needed to include clues on the map and NPCs (Feature 4), making sure that clues are also being collected by player 1. We also agreed to make another level of the game.
 
 # Takeaways from UX design, software design and implementation
