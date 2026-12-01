@@ -13,6 +13,7 @@ Arooj: Worked on the base functionality of clues being collected. Worked on crea
 If you have reused code (methods, classes, components, etc.), provide details of the elements that have been reused and include attributions to the original author(s) [if you followed tutorials, stack overflow posts, etc., include links to those as well]. Also discuss if reuse was beneficial (why/why not).
 
 Followed YouTube tutorials to include a door: (link)
+
 This was beneficial because we wanted to include a passage way to move to the next level. We thought spawning a door when a key is collected can indicate to players that you move on from the first level.
 
 # Agreement minutes with the GTA
