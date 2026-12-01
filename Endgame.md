@@ -12,7 +12,7 @@ If you have reused code (methods, classes, components, etc.), provide details of
 
 # Agreement minutes with the GTA
 Write down what you agreed with the GTA, including the feature (issue number) and changes needed to meet this sprint instructions.
-We agreed to implement the database portion of our game, the notebook of collected clues (Feature 5). We also needed to include clues on the map and NPCs, making sure that clues are also being collected (Feature 4). 
+We agreed to implement the database portion of our game, the notebook of collected clues (Feature 5). We also needed to include clues on the map and NPCs (Feature 4), making sure that clues are also being collected by player 1. We also agreed to make another level of the game.
 
 # Takeaways from UX design, software design and implementation
 Provide details on how UX design refined your product. You must indicate and justify at least three in screenshots of your product.
