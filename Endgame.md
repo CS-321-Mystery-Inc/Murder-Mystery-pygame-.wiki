@@ -1,7 +1,7 @@
 # Change log
 Document the changes if any to your requirements, architecture, and/or design. Briefly discuss when those changes were identified and how your team accommodated those changes.
 
-- Initially created another file for level 2. Rolled back to one gameplay file containing 2 levels. Trying to reference another file when the initial one already includes main menu functionality and selected number of players was difficult to do.
+- Initially created another file for level 2. Rolled back to one gameplay file and implemented level 2 instead. Referencing another file when the initial one already included main menu functionality and selected number of players was difficult to do.
 
 # Technology used
 We are using Pygame, a free open source Python library to create 2D video games.  
