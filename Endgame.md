@@ -16,3 +16,5 @@ Write down what you agreed with the GTA, including the feature (issue number) an
 # Takeaways from UX design, software design and implementation
 Provide details on how UX design refined your product. You must indicate and justify at least three in screenshots of your product.
 Additionally, provide two examples where your team identified a problem during design rather than implementation. Include documentation screenshots.
+
+One example where we identified a problem during design was deciding what key bindings belong to a player. Ideally, we wanted player 1 to use WASD + space bar and player 2 use arrows to follow the left to right convention. However, we realized that player 2 needs the space bar to dash as the astral form, so we swapped the key bindings and dropped the left to right pattern for the player 2 controls to make sense on the keyboard.
