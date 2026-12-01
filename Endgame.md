@@ -2,7 +2,7 @@
 Document the changes if any to your requirements, architecture, and/or design. Briefly discuss when those changes were identified and how your team accommodated those changes.
 
 - Initially created another file for level 2. Rolled back to one gameplay file and implemented level 2 instead. Referencing another file when the initial one already included main menu functionality and selected number of players was difficult to do.
-- Moved opening notebook in pause menu to in-game.
+- Moved opening notebook from pause menu to in-game instead.
 
 # Technology used
 We are using Pygame, a free open source Python library to create 2D video games.  
@@ -57,5 +57,7 @@ This is displayed after clicking 'NEW GAME'.
 When a player clicks 'ESC' on their keyboard, this pause menu shows up. We wanted to also keep this clean, so we opted the ability to open the notebook be in-game instead of users having to pause the game just to refer back to the notebook of collected clues. The notebook icon in-game is shown below. 
 
 <img width="1126" height="576" alt="Screenshot 2026-12-01 at 3 49 43 PM" src="https://github.com/user-attachments/assets/ef69e873-1a70-4699-b207-5146756436c4" />
+
+Deciding to make a 2D game instead of 3D was done partly because we wanted to use the Python language as this was a shared skillset amongst the group. Pygame is an established open-source library using Python that allows you to create 2D games, which is why we decided to make use of this framework. We wanted to appeal to a younger audience while following the theme/tone of the game, so we used clean 2D and dark contrasts for environments and assets in the game.
 
 One example where we identified a problem during design was deciding what key bindings belong to a player. Ideally, we wanted player 1 to use WASD and the space bar, and player 2 to use arrows so that we follow the left to right convention. However, we realized that player 2 needs the space bar to dash as the astral form. It would've been inconvenient for player 2 using arrows to traverse while having another hand on the space bar. Player 1 doesn't have special abilities, so it made sense to assign the simple right, left, and up arrows to them. We dropped the left to right pattern for the convenience of each player using one hand on the keyboard.
