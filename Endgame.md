@@ -35,6 +35,26 @@ Additionally, provide two examples where your team identified a problem during d
 
 <img width="1431" height="784" alt="Screenshot 2026-12-01 at 3 24 45 PM" src="https://github.com/user-attachments/assets/7cd8087c-977f-4d7e-a01e-600ea991cccb" />
 
-When you collect clues, you can open your notebook, which is basically a database of collected clues in the game. The icon for the notebook is in the middle of the screen when you're playing. We wanted the notebook/database view to be accessible to players so that they can access everything that they've collected over the game to deduce the mystery. You also have the ability to click through each of the clues on the left-hand side to see them in detail.
+When you collect clues, you can open your notebook, which is basically a database of collected clues in the game. The icon for the notebook is in the bottom-middle of the screen when you're playing. We wanted the notebook/database view to be accessible to players so that they can access everything that they've collected over the game to deduce the mystery. You also have the ability to click through each of the clues on the left-hand side to see them in detail.
+
+Our target audience is supposed to be younger kids, so we wanted to make our menus look as simple as possible so they can navigate around without feeling overwhelmed. We have very minimal buttons in our menus and only included ones that are absolutely necessary.
+
+<img width="817" height="530" alt="Screenshot 2026-12-01 at 3 49 15 PM" src="https://github.com/user-attachments/assets/05d1ba71-bbc9-485b-8f13-b95b3ac2256d" />
+
+This is our title screen which only needed three buttons; new game, options, and quit.
+
+<img width="936" height="304" alt="Screenshot 2026-12-01 at 3 49 22 PM" src="https://github.com/user-attachments/assets/a85d5ace-029f-4c49-9cae-6f220e2d291b" />
+
+This is displayed when a user clicks 'OPTIONS'. This shows the controls for moving in the game.
+
+<img width="813" height="380" alt="Screenshot 2026-12-01 at 3 49 38 PM" src="https://github.com/user-attachments/assets/7b676c56-6d74-4c73-930d-7ae29ddd047c" />
+
+This is displayed after clicking 'NEW GAME'. 
+
+<img width="615" height="334" alt="Screenshot 2026-12-01 at 3 49 50 PM" src="https://github.com/user-attachments/assets/6d4cd861-e7db-4f30-ba59-2631527eb5f9" />
+
+When a player clicks 'ESC' on their keyboard, this pause menu shows up. We wanted to also keep this clean, so we opted the ability to open the notebook be in-game instead of users having to pause the game just to refer back to the notebook of collected clues. The notebook icon in-game is shown below. 
+
+<img width="1126" height="576" alt="Screenshot 2026-12-01 at 3 49 43 PM" src="https://github.com/user-attachments/assets/ef69e873-1a70-4699-b207-5146756436c4" />
 
 One example where we identified a problem during design was deciding what key bindings belong to a player. Ideally, we wanted player 1 to use WASD and the space bar, and player 2 to use arrows so that we follow the left to right convention. However, we realized that player 2 needs the space bar to dash as the astral form. It would've been inconvenient for player 2 using arrows to traverse while having another hand on the space bar. Player 1 doesn't have special abilities, so it made sense to assign the simple right, left, and up arrows to them. We dropped the left to right pattern for the convenience of each player using one hand on the keyboard.
