@@ -10,6 +10,8 @@ Describe how the work was distributed for development purposes and mention who i
 
 Arooj: Worked on the base functionality of clues being collected. Worked on creating the backgrounds for level 1 and 2. Implemented door spawning when a key is collected. Created title screen. Worked on Endgame wiki.
 
+Sarah: Implemented the title screen when the game is run and the progression to the next level. Created the drawer and key assets. Fixed character sprite issues facing the wrong way. Added ability to toggle lever more than once.
+
 # Software Reuse
 To create and spawn a door, we loosely followed a Youtube tutorial. This was beneficial because we wanted to include a passage way to move to the next level. We thought spawning a door when a key is collected can indicate to players that you move on from the first level. The implementation differs a bit since the video shows the door already present in the level, but we made it so that the door is only visible when the key is collected.
 
