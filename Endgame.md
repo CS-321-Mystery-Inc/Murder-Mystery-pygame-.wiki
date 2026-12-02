@@ -41,7 +41,7 @@ Initially, Level 2 was created in a separate game loop file. We returned to the 
 
 To transport the player(s) from level 1 to level 2, we added a key that unlocks a door. We loosely followed a [YouTube tutorial](https://youtu.be/l287noFCfvA) for this; the door is already visible in the video, whereas our implementation hides the door until the key is collected.
 
-Multiple methods in gameloop.py were altered for reuse, but all of them were written by us. We organized them by functionality, which made them easier to call; for example, spawning clues and NPCs, loading assets, collecting clues, and updating the database (notebook and saving/loading the game) in each level.
+Multiple functions in gameloop.py were altered for reuse, but all of them were written by us. We organized them by functionality, which made them easier to call; for example, spawning clues and NPCs, loading assets, collecting clues, and updating the database (notebook and saving/loading the game) in each level.
 
 For the title screen, we referenced a [repository](https://github.com/russs123/pygame_tutorials/tree/main) that implements both a title screen and a pause menu. We also created the button GUI using [TextStudio](https://www.textstudio.com). For some of us, this was our first time working with Pygame; these references helped us develop the design we had in mind.
 
