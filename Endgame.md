@@ -31,8 +31,6 @@ Link to Graphic Website: https://www.textstudio.com
 We agreed to implement the database portion of our game, the notebook of collected clues (Feature 5). We also needed to include clues on the map and NPCs (Feature 4), making sure that clues are also being collected by player 1. We also agreed to make another level of the game.
 
 # Takeaways from UX design, software design and implementation
-Provide details on how UX design refined your product. You must indicate and justify at least three in screenshots of your product.
-Additionally, provide two examples where your team identified a problem during design rather than implementation. Include documentation screenshots.
 
 <img width="1431" height="784" alt="Screenshot 2026-12-01 at 3 24 45 PM" src="https://github.com/user-attachments/assets/7cd8087c-977f-4d7e-a01e-600ea991cccb" />
 
