@@ -17,15 +17,15 @@ If you have reused code (methods, classes, components, etc.), provide details of
 
 To create and spawn a door, we loosely followed a Youtube tutorial. This was beneficial because we wanted to include a passage way to move to the next level. We thought spawning a door when a key is collected can indicate to players that you move on from the first level. The implementation differs a bit since the video shows the door already present in the level, but we made it so that the door is only visible when the key is collected.
 
-Link to tutorial video: ()
+Link to tutorial video: https://youtu.be/l287noFCfvA?si=rw-VT8QaJN7bN3Pg
 
 There were also a lot of methods that were defined in the main gameplay loop file that we reused, but all functions in this file were created by us. We wanted to organize all functionalities so that it'd be easier to call and reuse, like spawning NPCs and clues, loading assets, collecting clues, and updating the database (notebook and saving/loading the game) in each level.
 
 For the title screen, we referenced a repository that showed how to implement both a title screen and a pause menu. We used a website to create the buttons for the title screen. This was beneficial since for some of us, this is our first time working with Pygame. Using references and watching tutorials helped us develop pieces of the game that we wanted to include.
 
-Link to Github: ()
+Link to Github: https://github.com/russs123/pygame_tutorials/tree/main
 
-Link to Website: ()
+Link to Graphic Website: https://www.textstudio.com
 
 # Agreement minutes with the GTA
 We agreed to implement the database portion of our game, the notebook of collected clues (Feature 5). We also needed to include clues on the map and NPCs (Feature 4), making sure that clues are also being collected by player 1. We also agreed to make another level of the game.
