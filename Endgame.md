@@ -54,11 +54,11 @@ This is displayed after clicking 'NEW GAME'.
 
 <img width="615" height="334" alt="Screenshot 2026-12-01 at 3 49 50 PM" src="https://github.com/user-attachments/assets/6d4cd861-e7db-4f30-ba59-2631527eb5f9" />
 
-When a player clicks 'ESC' on their keyboard, this pause menu shows up. We wanted to also keep this clean, so we opted the ability to open the notebook be in-game instead of users having to pause the game just to refer back to the notebook of collected clues. The notebook icon in-game is shown below. 
+When a player clicks 'ESC' on their keyboard, this pause menu shows up. We wanted to also keep this clean, so we opted the ability to open the notebook be in-game instead of users having to pause the game just to refer back to the notebook of collected clues. We thought it wasn't a great idea to have a reductive way of referring to notes when the players need it. The notebook icon in-game is shown below. 
 
 <img width="1126" height="576" alt="Screenshot 2026-12-01 at 3 49 43 PM" src="https://github.com/user-attachments/assets/ef69e873-1a70-4699-b207-5146756436c4" />
 
-Deciding to make a 2D game instead of 3D was done partly because we wanted to use the Python language as this was a shared skillset amongst the group. Pygame is an established open-source library using Python that allows you to create 2D games, which is why we decided to make use of this framework. We wanted to appeal to a younger audience while following the theme/tone of the game, so we used clean 2D and dark contrasts for environments and assets in the game.
+Deciding to make a 2D game instead of 3D was done partly because we wanted to use the Python language as this was a shared skillset amongst the group. Pygame is an established open-source library using Python that allows you to create 2D games, which is why we decided to make use of this framework. We wanted to appeal to a younger audience while following the theme/tone of the game, so we used clean 2D assets and a dark contrast for the colors in the game.
 
 One example where we identified a problem during design was deciding what key bindings belong to a player. Ideally, we wanted player 1 to use WASD and the space bar, and player 2 to use arrows so that we follow the left to right convention. However, we realized that player 2 needs the space bar to dash as the astral form. It would've been inconvenient for player 2 using arrows to traverse while having another hand on the space bar. Player 1 doesn't have special abilities, so it made sense to assign the simple right, left, and up arrows to them. We dropped the left to right pattern for the convenience of each player using one hand on the keyboard.
 
