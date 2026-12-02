@@ -10,20 +10,25 @@ Initially, Level 2 was created in a separate game loop file. We returned to the 
 
 # Contributions and Design Decisions
 
-Describe how the work was distributed for development purposes and mention who implemented each piece and based on which design documents and their source code. If multiple people have worked on one piece, document the % of contribution of each member with respect to that piece.
-
 **Arooj:**
 * Worked on the base functionality for clue collection.
 * Created the backgrounds for level 1 and 2.
 * Implemented door spawning when a key is collected.
-* Created the title screen.
-* Worked on the Endgame page (GitHub wiki).
+* Made the title screen.
+* Worked on the Endgame page (GitHub Wiki).
 
 **Sarah:**
 * Implemented the title screen when the game is run and level progression.
 * Created the drawer and key assets.
 * Fixed character sprite issues facing the wrong way.
 * Added the ability to toggle levers more than once.
+
+**Xuno:**
+* Drew the protagonist and initial notebook designs.
+* Patched edge cases in the main menu.
+* Loaded assets for clues and NPCs.
+* Created NPC class containing narrative and dialogue (npc.py).
+* Worked on the Endgame page (GitHub Wiki).
 
 # Software Reuse
 
@@ -34,6 +39,7 @@ Multiple methods in gameloop.py were altered for reuse, but all of them were wri
 For the title screen, we referenced a [repository](https://github.com/russs123/pygame_tutorials/tree/main) that implements both a title screen and a pause menu. We also created the button GUI using [TextStudio](https://www.textstudio.com). For some of us, this was our first time working with Pygame; these references helped us develop the design we had in mind.
 
 # Agreement Minutes with the GTA
+
 We agreed to refine the database portion of our game; at the time, it only stored one snapshot of the game that the player can load if needed. Now, it stores clues across both levels, which appear in the player's notebook (Features 3 and 5). Additionally, we needed to implement level 2 and spawn clues (i.e., items and NPCs) across the map (Feature 4).
 
 # Takeaways from UX design, Software Design, and Implementation
