@@ -1,6 +1,4 @@
 # Change log
-Document the changes if any to your requirements, architecture, and/or design. Briefly discuss when those changes were identified and how your team accommodated those changes.
-
 - Initially created another file for level 2. Rolled back to one gameplay file and implemented level 2 instead. Referencing another file when the initial one already included main menu functionality and selected number of players was difficult to do.
 - Moved opening notebook from pause menu to in-game instead.
 
@@ -13,8 +11,6 @@ Describe how the work was distributed for development purposes and mention who i
 Arooj: Worked on the base functionality of clues being collected. Worked on creating the backgrounds for level 1 and 2. Implemented door spawning when a key is collected. Created title screen. Worked on Endgame wiki.
 
 # Software Reuse
-If you have reused code (methods, classes, components, etc.), provide details of the elements that have been reused and include attributions to the original author(s) [if you followed tutorials, stack overflow posts, etc., include links to those as well]. Also discuss if reuse was beneficial (why/why not).
-
 To create and spawn a door, we loosely followed a Youtube tutorial. This was beneficial because we wanted to include a passage way to move to the next level. We thought spawning a door when a key is collected can indicate to players that you move on from the first level. The implementation differs a bit since the video shows the door already present in the level, but we made it so that the door is only visible when the key is collected.
 
 Link to tutorial video: https://youtu.be/l287noFCfvA?si=rw-VT8QaJN7bN3Pg
