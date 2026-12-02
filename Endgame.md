@@ -6,7 +6,7 @@ Initially, Level 2 was created in a separate game loop file. We returned to the 
 
 * **Base Code:** Python/Pygame
 * **Custom Sprites:** LibreSprite
-* **Outsourced Sprites:** itch.io
+* [**Outsourced Assets:**](https://github.com/CS-321-Mystery-Inc/Murder-Mystery-pygame-/wiki/References) itch.io, GitHub, YouTube, TextStudio
 
 # Contributions and Design Decisions
 
