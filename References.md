@@ -13,3 +13,5 @@
 [7] The Psychic Studio. n.d. Justice Tarot Card Meaning. _The Psychic Studio_. https://thepsychicstudio.com/tarot-card-meanings/justice
 
 [8] ToffeeCraft. 2025. Slime Cat Mega Pack. _itch.io_. https://toffeecraft.itch.io/slime-cat-mega-pack
+
+[9] https://youtu.be/l287noFCfvA?si=rw-VT8QaJN7bN3Pg
