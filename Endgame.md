@@ -19,7 +19,7 @@ To create and spawn a door, we loosely followed a Youtube tutorial. This was ben
 
 Link to tutorial video: ()
 
-There were also a lot of methods that were defined in the main gameplay loop file that we reused, but all functions in this file were created by us. We wanted to organize all functionalities so that it'd be easier to call and reuse, like spawning NPCs and clues, collecting clues, and updating the database (notebook and saving/loading the game).
+There were also a lot of methods that were defined in the main gameplay loop file that we reused, but all functions in this file were created by us. We wanted to organize all functionalities so that it'd be easier to call and reuse, like spawning NPCs and clues, loading assets, collecting clues, and updating the database (notebook and saving/loading the game) in each level.
 
 For the title screen, we referenced a repository that showed how to implement both a title screen and a pause menu. We used a website to create the buttons for the title screen. This was beneficial since for some of us, this is our first time working with Pygame. Using references and watching tutorials helped us develop pieces of the game that we wanted to include.
 
