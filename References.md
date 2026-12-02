@@ -14,4 +14,6 @@
 
 [8] ToffeeCraft. 2025. Slime Cat Mega Pack. _itch.io_. https://toffeecraft.itch.io/slime-cat-mega-pack
 
-[9] https://youtu.be/l287noFCfvA?si=rw-VT8QaJN7bN3Pg
+[9] Jeremy Hieb. 2019. pygame video 41 Creating a Door and a Key. https://youtu.be/l287noFCfvA?si=rw-VT8QaJN7bN3Pg
+
+[10] Text Studio. https://www.textstudio.com/
