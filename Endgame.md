@@ -30,6 +30,13 @@ Initially, Level 2 was created in a separate game loop file. We returned to the 
 * Created NPC class containing narrative and dialogue (npc.py).
 * Worked on the Endgame page (GitHub Wiki).
 
+**Jasmin:**
+* Implemented the SQLite database for storing collected evidence and game state.
+* Implemented the interactive investigation notebook, including clue selection, detailed descriptions, and collection notifications.
+* Integrated save/load functionality into the pause menu and added a save confirmation notification during gameplay.
+* Implemented interactive NPC dialogue boxes across both levels using the existing NPC dialogue data.
+* Refined lever interaction to prevent repeated activation and added sound effects.
+
 # Software Reuse
 
 To transport the player(s) from level 1 to level 2, we added a key that unlocks a door. We loosely followed a [YouTube tutorial](https://youtu.be/l287noFCfvA) for this; the door is already visible in the video, whereas our implementation hides the door until the key is collected.
