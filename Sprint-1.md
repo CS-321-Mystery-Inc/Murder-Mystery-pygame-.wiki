@@ -10,7 +10,7 @@
 
 <img width="328" height="185" alt="Screenshot 2026-11-04 at 3 15 54 PM" src="https://github.com/user-attachments/assets/54301f2b-865f-4e41-84f6-35a04b86dac8" />
 
-# **Revised Use Case Diagram (Sprint 1)**
+# **Revised Use Case Diagram**
 <img width="328" height="185" alt="IMG_2423" src="https://github.com/user-attachments/assets/751923fb-3e49-48b7-bd29-e7a903733cc6" />
 
 In our initial use case diagram, we only defined the high-level interpretation of the game's structure, including the program's beginning, setup (which wasn't defined), and player input. The latter grants users the ability to update game objects and quit the game (i.e., end the program). We initially thought to use sockets and have an AI companion system support the multiplayer aspect of the game.
