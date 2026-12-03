@@ -20,3 +20,7 @@ Sean:
 Jasmin:
 
 Sarah:
+<img width="1059" height="557" alt="image" src="https://github.com/user-attachments/assets/13808e0b-8f0f-41c3-a543-250fbf52c168" />
+<img width="756" height="808" alt="image" src="https://github.com/user-attachments/assets/50c1a572-d90a-4040-b442-cd8c49df4b20" />
+<img width="825" height="647" alt="image" src="https://github.com/user-attachments/assets/6ef9490e-bebf-4c27-a3e9-3b675c247df3" />
+<img width="825" height="727" alt="image" src="https://github.com/user-attachments/assets/efa918d0-55d8-4ed1-9c87-7617b433d4b7" />
