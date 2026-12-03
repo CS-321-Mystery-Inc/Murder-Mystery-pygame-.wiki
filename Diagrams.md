@@ -1,6 +1,6 @@
 Page dedicated to diagrams created during development.
 
-Arooj's diagrams:
+Arooj:
 
 <img width="1849" height="608" alt="IMG_2418" src="https://github.com/user-attachments/assets/c976662a-3735-485d-8e00-cd58de43a80b" />
 <img width="1744" height="626" alt="IMG_2419" src="https://github.com/user-attachments/assets/90363085-adae-4ad9-89c6-1d9b9df7d2d7" />
@@ -12,3 +12,11 @@ Arooj's diagrams:
 <img width="1108" height="915" alt="IMG_2426" src="https://github.com/user-attachments/assets/d1e9ecb8-f2f8-48bd-8bb6-e89df4d5033d" />
 <img width="2236" height="1102" alt="IMG_2427" src="https://github.com/user-attachments/assets/d07f7f1d-906d-4888-b742-26a8114830bf" />
 <img width="2174" height="687" alt="IMG_2416" src="https://github.com/user-attachments/assets/5998a66d-a0eb-4f9b-9b2f-21941ef0aa4d" />
+
+Xuno:
+
+Sean:
+
+Jasmin:
+
+Sarah:
