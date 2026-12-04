@@ -26,6 +26,9 @@
 
 **Jasmin:**
 
+<img width="732" height="796" alt="IMG_1_J" src="https://github.com/user-attachments/assets/e369d74d-18cd-4dd6-a9de-bf32158ccbd7" />
+<img width="507" height="812" alt="IMG_2_J" src="https://github.com/user-attachments/assets/8362a212-9d9b-4c86-a78a-cbab13e095a4" />
+
 **Sarah:**
 
 <img width="1059" height="557" alt="IMG_1_S" src="https://github.com/user-attachments/assets/13808e0b-8f0f-41c3-a543-250fbf52c168" />
